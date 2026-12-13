@@ -26,9 +26,9 @@ Stats provided by:
 ### Most Starred
 
 1. [Flipper_Zero](https://github.com/RocketGod-git/Flipper_Zero) - ★ 1642
-1. [flipper-zero-rf-jammer](https://github.com/RocketGod-git/flipper-zero-rf-jammer) - ★ 834
+1. [flipper-zero-rf-jammer](https://github.com/RocketGod-git/flipper-zero-rf-jammer) - ★ 835
 1. [HackRF-Treasure-Chest](https://github.com/RocketGod-git/HackRF-Treasure-Chest) - ★ 774
-1. [ProtoPirate](https://github.com/RocketGod-git/ProtoPirate) - ★ 772
+1. [ProtoPirate](https://github.com/RocketGod-git/ProtoPirate) - ★ 773
 1. [RocketGods-SubGHz-Toolkit](https://github.com/RocketGod-git/RocketGods-SubGHz-Toolkit) - ★ 301
 1. [flipper-zero-carjacker](https://github.com/RocketGod-git/flipper-zero-carjacker) - ★ 245
 1. [evilportal-htmlsquash](https://github.com/RocketGod-git/evilportal-htmlsquash) - ★ 178
@@ -48,7 +48,7 @@ Stats provided by:
 1. [ChatGPT-Creations](https://github.com/RocketGod-git/ChatGPT-Creations) - ★ 44
 1. [Flipper_Zero-sub_converter](https://github.com/RocketGod-git/Flipper_Zero-sub_converter) - ★ 42
 1. [Flipper-Zero-SubGHz-Signal-Generator](https://github.com/RocketGod-git/Flipper-Zero-SubGHz-Signal-Generator) - ★ 41
-1. [mayhem-mobile](https://github.com/RocketGod-git/mayhem-mobile) - ★ 40
+1. [mayhem-mobile](https://github.com/RocketGod-git/mayhem-mobile) - ★ 41
 1. [Ubertooth-Bluetooth-Spy](https://github.com/RocketGod-git/Ubertooth-Bluetooth-Spy) - ★ 36
 1. [rekognition-bot](https://github.com/RocketGod-git/rekognition-bot) - ★ 33
 1. [hashcat-discord-bot](https://github.com/RocketGod-git/hashcat-discord-bot) - ★ 32
@@ -67,7 +67,7 @@ Stats provided by:
 1. [Discord-Server-Member-Recon](https://github.com/RocketGod-git/Discord-Server-Member-Recon) - ★ 14
 1. [YARD-Stick-One-WebUSB-Control](https://github.com/RocketGod-git/YARD-Stick-One-WebUSB-Control) - ★ 14
 1. [Defcon33-TPP-RL-badge](https://github.com/RocketGod-git/Defcon33-TPP-RL-badge) - ★ 12
-1. [wardrive-stats](https://github.com/RocketGod-git/wardrive-stats) - ★ 11
+1. [wardrive-stats](https://github.com/RocketGod-git/wardrive-stats) - ★ 12
 1. [Flipper_Zero-Wheel_of_Fortune](https://github.com/RocketGod-git/Flipper_Zero-Wheel_of_Fortune) - ★ 10
 1. [Hashcat-Discord-Bot-V2](https://github.com/RocketGod-git/Hashcat-Discord-Bot-V2) - ★ 10
 1. [paste-search-discord-bot](https://github.com/RocketGod-git/paste-search-discord-bot) - ★ 10
@@ -106,7 +106,7 @@ Stats provided by:
 1. [Flipper-Zero-Radio-Scanner](https://github.com/RocketGod-git/Flipper-Zero-Radio-Scanner) - 🍴 16
 1. [hackcheck-data-breach-search-discord-bot](https://github.com/RocketGod-git/hackcheck-data-breach-search-discord-bot) - 🍴 16
 1. [Dark-Web-Discord-Bot](https://github.com/RocketGod-git/Dark-Web-Discord-Bot) - 🍴 14
-1. [wardrive-go](https://github.com/RocketGod-git/wardrive-go) - 🍴 11
+1. [wardrive-go](https://github.com/RocketGod-git/wardrive-go) - 🍴 12
 1. [Flipper-Zero-SUB-Analyzer](https://github.com/RocketGod-git/Flipper-Zero-SUB-Analyzer) - 🍴 11
 1. [DFU-Binary-Extractor](https://github.com/RocketGod-git/DFU-Binary-Extractor) - 🍴 11
 1. [RocketGod-git](https://github.com/RocketGod-git/RocketGod-git) - 🍴 10
@@ -309,8 +309,8 @@ Stats provided by:
 
 ## Contributors
 
-1. [github-actions[bot]](https://github.com/github-actions[bot]) - 💼 3375
-1. [RocketGod-git](https://github.com/RocketGod-git) - 💼 3228
+1. [github-actions[bot]](https://github.com/github-actions[bot]) - 💼 3423
+1. [RocketGod-git](https://github.com/RocketGod-git) - 💼 3251
 1. [mossmann](https://github.com/mossmann) - 💼 1524
 1. [jboone](https://github.com/jboone) - 💼 511
 1. [martinling](https://github.com/martinling) - 💼 366
@@ -701,6 +701,6 @@ Stats provided by:
 
 ## Timestamp
 
-2026-12-12 06:28:20
+2026-12-13 06:31:15
 
 ![rocketgod_logo](https://github.com/RocketGod-git/shodanbot/assets/57732082/7929b554-0fba-4c2b-b22d-6772d23c4a18)
